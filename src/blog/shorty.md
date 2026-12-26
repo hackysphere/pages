@@ -25,3 +25,5 @@ While the readme on the project lists some alternatives, it doesn't really say h
 shorty and its documentation is available at [the github repo](https://github.com/hackysphere/shorty)
 
 shorty is open source software, licensed under MIT
+
+no AI was used during development
