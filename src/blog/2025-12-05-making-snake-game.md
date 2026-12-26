@@ -73,7 +73,7 @@ Nevertheless, I am still happy with the final result, and I do want to try to ma
 ***
 
 ## play the game
-{/* there is no image because RichImage is broken */}
+<!-- there is no image because RichImage is broken -->
 
 Want to check out the game? Go to https://snake.hcks.dev
 

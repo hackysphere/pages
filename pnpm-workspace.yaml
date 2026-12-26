@@ -1,3 +1,4 @@
+packages: ["."] # cloudflare workers needs this in order to build
 allowBuilds:
   esbuild: true
   sharp: true
